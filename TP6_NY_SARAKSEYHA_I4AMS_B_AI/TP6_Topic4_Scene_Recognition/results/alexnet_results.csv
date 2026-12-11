@@ -1,0 +1,2 @@
+Model,Training Method,Epochs,Training Loss,Training Accuracy (%),Test Loss,Top-1 Accuracy (%),Top-5 Accuracy (%),Macro-F1,Total Parameters,Trainable Parameters,Frozen Parameters,Training Time (s),Inference Batch Time (ms),Inference Image Time (ms),Throughput (images/s)
+AlexNet,From Scratch,30,5.901495781989947,0.11643835616438356,5.899903281486198,0.273972602739726,1.36986301369863,1.4971180477580657e-05,58499245,58499245,0,2239.1556767269994,13.479719766655762,0.42124124270799257,2373.936591705497

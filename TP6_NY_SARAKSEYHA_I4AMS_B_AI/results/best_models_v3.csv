@@ -1,0 +1,11 @@
+Criterion,Experiment,Model,Training Method,Value
+Lowest Validation Loss,E5,ConvNeXt-Tiny,Partial Fine-Tuning,2.4629075632356616
+Highest Validation Accuracy,E5,ConvNeXt-Tiny,Partial Fine-Tuning,39.97260273972603
+Highest Top-1 Accuracy,E5,ConvNeXt-Tiny,Partial Fine-Tuning,42.63013698630137
+Highest Top-5 Accuracy,E5,ConvNeXt-Tiny,Partial Fine-Tuning,73.20547945205479
+Highest Macro-F1,E5,ConvNeXt-Tiny,Partial Fine-Tuning,0.4156075521916237
+Smallest Generalization Gap,E1,AlexNet,From Scratch,6.986301369863012
+Fewest Trainable Parameters,E4,ConvNeXt-Tiny,Feature Extraction,280685.0
+Lowest Training Cost,E1,AlexNet,From Scratch,24.670523875133345
+Fastest Inference,E1,AlexNet,From Scratch,0.3875993416667
+Highest Throughput,E1,AlexNet,From Scratch,2579.983742232226

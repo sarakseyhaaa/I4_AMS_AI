@@ -4,3 +4,12 @@ __pycache__/
 *.zip
 .env
 .DS_Store
+
+# Dataset cache
+*.cache
+
+# Periodic training checkpoints
+epoch*.pt
+
+# Temporary files
+*.tmp

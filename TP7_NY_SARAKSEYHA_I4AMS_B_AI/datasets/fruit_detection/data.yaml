@@ -1,0 +1,15 @@
+train: train/images
+val: valid/images
+test: test/images
+nc: 3
+names:
+- apple
+- banana
+- orange
+roboflow:
+  workspace: omer-vbulj
+  project: fruit-detection-ro8pa
+  version: 14
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/omer-vbulj/fruit-detection-ro8pa/dataset/14
+path: /content/drive/MyDrive/I4_AMS_B_AI/TP7/datasets/fruit_detection

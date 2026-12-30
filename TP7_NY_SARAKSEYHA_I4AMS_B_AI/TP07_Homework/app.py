@@ -20,7 +20,7 @@ st.set_page_config(page_title='AgriVision AI', page_icon='🌱', layout='wide')
 def load_model(path, modified_time):
     return YOLO(path)
 
-st.title('🌱 AgriVision AI')
+st.title('AgriVision AI')
 st.caption('Smart agriculture · Crop & produce detection · HW-TP07')
 if not MODEL_PATH.is_file():
     st.error(f'Model not found: {MODEL_PATH}. Copy your homework best.pt into models/.')
@@ -134,3 +134,5 @@ else:
                  column_config={'Confidence': st.column_config.NumberColumn(format='%.3f')})
 st.download_button('Download prediction CSV', table.to_csv(index=False).encode('utf-8'),
                    'predictions.csv', 'text/csv')
+
+# python -m streamlit run app.py 

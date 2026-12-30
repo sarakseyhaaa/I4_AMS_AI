@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+datasets/
+*.avi
+*.mp4
+*.mov

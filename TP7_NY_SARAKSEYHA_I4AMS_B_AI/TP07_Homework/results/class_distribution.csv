@@ -1,0 +1,11 @@
+,train,valid,test,Total,Percentage (%)
+Cabbage,6480,323,133,6936,37.8
+Corn,1152,0,45,1197,6.52
+Lettuce,7161,72,215,7448,40.59
+Padi,645,86,18,749,4.08
+Purecorn-Discoloredcorn,3,0,0,3,0.02
+Tomato,332,34,38,404,2.2
+Wheathead,1053,36,28,1117,6.09
+damaged corn,33,0,9,42,0.23
+discolored corn,243,25,5,273,1.49
+purecorn,165,14,3,182,0.99
